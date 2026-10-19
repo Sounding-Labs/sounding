@@ -18,6 +18,8 @@ import sys
 import urllib.parse
 from pathlib import Path
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parent.parent
 
 # Fenced blocks and inline code are not links, whatever they look like.
